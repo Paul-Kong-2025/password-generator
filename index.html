@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>密码生成器</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部标题 -->
+        <header class="header">
+            <h1>密码生成器</h1>
+            <p class="subtitle">随机生成，请妥善保存</p>
+        </header>
+        
+        <!-- 主内容区 -->
+        <main class="main">
+            <!-- 密码显示区域 -->
+            <section class="password-section">
+                <div class="password-frame">
+                    <!-- 密码显示框 -->
+                    <div class="password-display" id="passwordDisplay">
+                        <div class="password-list" id="passwordList"></div>
+                    </div>
+                    
+                    <!-- 按钮区域 -->
+                    <div class="button-group">
+                        <button class="btn generate-btn" id="generateBtn">生成密码</button>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 选项区域 -->
+            <section class="options-section">
+                <div class="option-item">
+                    <input type="checkbox" id="fivePasswords" class="option-checkbox">
+                    <label for="fivePasswords" class="option-label">生成五条密码</label>
+                </div>
+                <div class="option-item">
+                    <input type="checkbox" id="noSymbols" class="option-checkbox">
+                    <label for="noSymbols" class="option-label">无特殊字符</label>
+                </div>
+            </section>
+        </main>
+        
+        <!-- 底部信息 -->
+        <footer class="footer">
+            <p>©All rights reserved by Kong</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

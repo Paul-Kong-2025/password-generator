@@ -1,0 +1,324 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 头部样式 */
+.header {
+    text-align: center;
+    padding: 40px 0 30px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.header .subtitle {
+    font-size: 14px;
+    color: #b0b0b0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* 主内容区 */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* 密码显示区域 */
+.password-section {
+    width: 100%;
+}
+
+.password-frame {
+    background-color: #1e1e1e;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 20px 20px;
+}
+
+.password-display {
+    background-color: #2a2a2a;
+    border: none;
+    border-radius: 8px;
+    padding: 20px;
+    min-height: 180px;
+    margin-bottom: 20px;
+    overflow-y: auto;
+}
+
+.password-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.password-item {
+    background-color: #333333;
+    border: 1px solid #404040;
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ffffff;
+    word-break: break-all;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* 按钮区域 */
+.button-group {
+    display: flex;
+}
+
+.btn {
+    flex: 1;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.generate-btn {
+    background-color: #00F888;
+    color: #000000;
+}
+
+.generate-btn:hover {
+    background-color: #00E07A;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 248, 136, 0.4);
+}
+
+.copy-btn {
+    background-color: #00F888;
+    color: #000000;
+}
+
+.copy-btn:hover {
+    background-color: #00E07A;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 248, 136, 0.4);
+}
+
+/* 选项区域 */
+.options-section {
+    background-color: #1e1e1e;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+}
+
+.option-checkbox {
+    width: 18px;
+    height: 18px;
+    margin-right: 12px;
+    accent-color: #00F888;
+}
+
+.option-label {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* 底部样式 */
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    color: #b0b0b0;
+    font-size: 0.9rem;
+}
+
+/* 响应式设计 */
+
+/* Web端适配 */
+@media (min-width: 768px) {
+    .container {
+        max-width: 800px;
+    }
+    
+    .header h1 {
+        font-size: 3rem;
+    }
+    
+    .password-display {
+        min-height: 200px;
+    }
+    
+    .password-item {
+        font-size: 1.1rem;
+        padding: 14px 18px;
+    }
+    
+    .btn {
+        font-size: 1.1rem;
+        padding: 16px 24px;
+    }
+}
+
+/* iPhone 16 及以上机型适配 */
+@media (max-width: 767px) {
+    .container {
+        padding: 16px;
+    }
+    
+    .header {
+        padding: 30px 0 20px;
+    }
+    
+    .header h1 {
+        font-size: 2rem;
+    }
+    
+    .password-frame {
+        padding: 16px;
+    }
+    
+    .password-display {
+        padding: 16px;
+        min-height: 160px;
+    }
+    
+    .password-item {
+        font-size: 0.9rem;
+        padding: 10px 14px;
+    }
+    
+    .button-group {
+        flex-direction: column;
+    }
+    
+    .btn {
+        padding: 12px 16px;
+        font-size: 0.95rem;
+    }
+    
+    .options-section {
+        padding: 16px;
+    }
+    
+    .option-label {
+        font-size: 1rem;
+    }
+}
+
+/* iPhone 16 Pro Max 等大屏手机适配 */
+@media (min-width: 428px) and (max-width: 767px) {
+    .header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .password-display {
+        min-height: 180px;
+    }
+    
+    .password-item {
+        font-size: 1rem;
+    }
+    
+    .btn {
+        font-size: 1rem;
+        padding: 14px 18px;
+    }
+}
+
+/* 小屏幕手机适配 */
+@media (max-width: 375px) {
+    .header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .password-display {
+        min-height: 140px;
+    }
+    
+    .password-item {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.password-item {
+    animation: fadeIn 0.3s ease-out forwards;
+}
+
+.password-item:nth-child(1) { animation-delay: 0.05s; }
+.password-item:nth-child(2) { animation-delay: 0.1s; }
+.password-item:nth-child(3) { animation-delay: 0.15s; }
+.password-item:nth-child(4) { animation-delay: 0.2s; }
+.password-item:nth-child(5) { animation-delay: 0.25s; }
+
+/* 复制成功提示 */
+.copy-success {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #27ae60;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    animation: slideIn 0.3s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
